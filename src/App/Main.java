@@ -1,5 +1,5 @@
 package App;
-
+// Angello Alexis Ponce Diaz. 220254860-0. Luis Guillermo Lanas Cuello. 219609620
 import menu.MenuAdministrador;
 import menu.MenuAnalista;
 import sistema.Sistema;
